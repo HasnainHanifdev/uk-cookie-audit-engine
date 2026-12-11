@@ -22,5 +22,21 @@ Output: `uk_cookie_audit_results.csv` + `screenshots/`
 ## ⚖️ Disclaimer
 *This tool is for technical data collection and automated web auditing only. Output is informational for compliance review and does not constitute legal advice.*
 
+## 📊 Project Demo & Results
+
+This engine was stress-tested against the top 20 UK websites. Here is the visual proof of the Hybrid Architecture in action:
+
+### 1. Automated Execution (Terminal Output)
+The engine successfully detects CMPs and executes rejection flows automatically.
+![Terminal Proof](assets/terminal_proof.png)
+
+### 2. Structured Data Export (CSV Output)
+Every run exports a clean, structured CSV containing cookies, network trackers, and execution status.
+![CSV Proof](assets/csv_proof.png)
+
+### 3. Visual QA Proof (Before & After)
+The engine captures timestamped screenshots to prove the state of the website before and after automation.
+![Visual Proof](assets/visual_proof.png)
+
 ## 📬 Contact
 Built by Hasnain Hanif — available for custom automation & compliance auditing projects.
